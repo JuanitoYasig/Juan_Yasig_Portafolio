@@ -9,38 +9,21 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="imagenes/perfil.jpg" type="image/x-icon">
     <link
         href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Madimi+One&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="estilos.css">
 </head>
 
-<body data-spy="scroll" data-target="#navbar" data-offset="70">
+<body>
 
-    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top" style="background:var(--card-bg);">
-
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item"><a class="nav-link" href="#about">Sobre Mí</a></li>
-                <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
-                <li class="nav-item"><a class="nav-link" href="#education">Certificaciones</a></li>
-                <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <div class="pt-5 pb-3 text-center">
-        <div class="row">
-            <div class="col-4">
-                <header class="container-fluid pt-5 pb-3" style="width: 100%;">
+    <div class="portfolio-shell text-center">
+            <aside id="parte_izquierda">
+                <header class="container-fluid pt-2 pb-3" style="width: 100%;">
                     <div class="row align-items-center">
                         <div class="col-md-12 text-center">
-                            <img src="imagenes/perfil.jpg" alt="Foto de perfil"
+                            <img src="imagenes/perfil2.png" alt="Foto de perfil"
                                 class="profile-pic animate__animated animate__fadeInDown">
                             <div class="display-4 animate__animated animate__fadeInDown text-name">Juan Carlos Yasig
                             </div>
@@ -50,12 +33,11 @@
                             <hr style="border-color:var(--card-accent);">
                             <div
                                 class="d-flex flex-wrap align-items-center mb-2 text-center justify-content-center animate__animated animate__fadeInDown">
-                                <span class="badge badge-tech">PHP</span>
-                                <span class="badge badge-tech">HTML</span>
+                                <span class="badge badge-tech">PHP + HTML + CSS + JS</span>
+                                <span class="badge badge-tech">Laravel</span>
+                                <span class="badge badge-tech">Livewire</span>
                                 <span class="badge badge-tech">Bootstrap</span>
                                 <span class="badge badge-tech">SQL</span>
-                                <span class="badge badge-tech">Javascript</span>
-                                <span class="badge badge-tech">CSS</span>
                                 <span class="badge badge-tech">AJAX</span>
                                 <span class="badge badge-tech">Cloud Hosting</span>
                                 <span class="badge badge-tech">Canva</span>
@@ -67,11 +49,9 @@
 
                 <div class="col-md-12">
                     <div class="d-flex flex-column align-items-center mb-3">
-                        <div class="card text-center p-3 animate__animated animate__fadeInUp"
-                            style="border-radius: 16px; min-width: 120px; background: var(--card-bg); color: var(--text-main); max-width: 250px;">
+                        <div class="card contact-card text-center p-3 animate__animated animate__fadeInUp">
                             <div class="mb-2">
-                                <span class="rounded-circle bg-light d-inline-block"
-                                    style="width:40px; height:40px; line-height:40px;">
+                                <span class="contact-icon">
                                     <img src="iconos/llamada-telefonica.svg" alt="Teléfono" width="24" height="24"
                                         style="vertical-align:middle;">
                                 </span>
@@ -80,26 +60,12 @@
                                 <span id="phoneText">+593 967 212 2283</span>
                             </div>
                         </div>
-                        <style>
-                            .social-icon {
-                                transition: transform 0.25s, box-shadow 0.25s, border 0.25s;
-                                /* border: 4px solid var(--card-bg); */
-                                display: inline-block;
-                            }
-
-                            .social-icon:hover {
-                                transform: scale(1.15);
-                                /* border: 4px solid var(--card-accent); */
-                                box-shadow: 0 4px 12px rgba(38, 208, 206, 0.18);
-                            }
-                        </style>
                         <div class="d-flex justify-content-center align-items-center mt-3"
                             style="gap: 12px; flex-wrap: wrap;">
                             <a href="https://www.facebook.com/junior.yasig.9" target="_blank"
                                 class="mx-1 animate__animated animate__fadeInUp social-anim" data-toggle="tooltip"
                                 title="Facebook">
-                                <span class="bg-light d-inline-block text-center social-icon"
-                                    style="border-radius: 50%;">
+                                <span class="social-icon">
                                     <img src="iconos/fb.png" alt="Facebook" width="40" height="40"
                                         style="vertical-align:middle;">
                                 </span>
@@ -107,8 +73,7 @@
                             <a href="https://instagram.com/juanelocy" target="_blank"
                                 class="mx-1 animate__animated animate__fadeInUp social-anim" data-toggle="tooltip"
                                 title="Instagram">
-                                <span class="bg-light d-inline-block text-center social-icon"
-                                    style="border-radius: 50%;">
+                                <span class="social-icon">
                                     <img src="iconos/ig.png" alt="Instagram" width="40" height="40"
                                         style="vertical-align:middle;">
                                 </span>
@@ -116,8 +81,7 @@
                             <a href="https://github.com/juanelocy" target="_blank"
                                 class="mx-1 animate__animated animate__fadeInUp social-anim" data-toggle="tooltip"
                                 title="GitHub">
-                                <span class="bg-light d-inline-block text-center social-icon"
-                                    style="border-radius: 50%;">
+                                <span class="social-icon">
                                     <img src="iconos/gh.png" alt="GitHub" width="40" height="40"
                                         style="vertical-align:middle;">
                                 </span>
@@ -125,8 +89,7 @@
                             <a href="https://linkedin.com/in/juancarlosyasig" target="_blank"
                                 class="mx-1 animate__animated animate__fadeInUp social-anim" data-toggle="tooltip"
                                 title="LinkedIn">
-                                <span class="bg-light d-inline-block text-center social-icon"
-                                    style="border-radius: 50%;">
+                                <span class="social-icon">
                                     <img src="iconos/linkedin.png" alt="LinkedIn" width="40" height="40"
                                         style="vertical-align:middle;">
                                 </span>
@@ -134,8 +97,7 @@
                             <a href="https://wa.me/593967212283?text=Hola%20Juan%2C%20te%20contacto%20desde%20tu%20Hoja%20de%20Vida%20Web"
                                 target="_blank" class="mx-1 animate__animated animate__fadeInUp social-anim"
                                 data-toggle="tooltip" title="WhatsApp">
-                                <span class="bg-light d-inline-block text-center social-icon"
-                                    style="border-radius: 50%;">
+                                <span class="social-icon">
                                     <img src="iconos/wh.png" alt="WhatsApp" width="40" height="40"
                                         style="vertical-align:middle;">
                                 </span>
@@ -143,8 +105,7 @@
                             <a href="mailto:juancarlosyasig-85@hotmail.com" target="_blank"
                                 class="mx-1 animate__animated animate__fadeInUp social-anim" data-toggle="tooltip"
                                 title="Correo">
-                                <span class="bg-light d-inline-block text-center social-icon"
-                                    style="border-radius: 50%;">
+                                <span class="social-icon">
                                     <img src="iconos/email.png" alt="Correo" width="40" height="40"
                                         style="vertical-align:middle;">
                                 </span>
@@ -160,43 +121,49 @@
                     <h2 class="display-4 animate__animated animate__fadeInDown title-left">Educación</h2>
                     <div class="animate__animated animate__fadeInRight" style="text-align: left;">
                         <ul class="mb-0">
-                            <li>Bachillerato en Ciencias Generales</li>
-                            <li>Certificación B1 en Inglés</li>
                             <li>Ingeniería en Tecnologías de la Información</li>
+                            <li>Certificación B1 en Inglés</li>
+                            <li>+863 Horas de experiencia y capacitaciónes</li>
                         </ul>
                     </div>
                 </div>
-                <br>
+            </aside>
 
+            <main id="parte_derecha" data-spy="scroll" data-target="#navbar" data-offset="90">
+                <nav id="navbar" class="navbar navbar-expand-lg navbar-dark portfolio-navbar"
+                    style="background:var(--card-bg);">
 
-                <div class="col-md-12">
-                    <h2 class="display-4 animate__animated animate__fadeInDown title-left">Hobbies</h2>
-                    <div class="animate__animated animate__fadeInRight" style="text-align: left;">
-                        <ul class="mb-0">
-                            <li>Entrenar MMA</li>
-                            <li>Jugar videojuegos</li>
-                            <li>Cocinar</li>
-                            <li>Aprender cosas nuevas</li>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item"><a class="nav-link" href="#about">Sobre Mí</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#education">Certificaciones</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
                         </ul>
                     </div>
-                </div>
-                <br>
+                </nav>
 
-            </div>
-            <div class="col-8">
+                <div class="portfolio-content">
                 <section id="about" class="container-fluid my-5" style="text-align: left;">
                     <div class="row">
                         <div class="col-md-12">
                             <h2 class="section-title animate__animated animate__fadeInLeft">Sobre mi</h2>
                             <div class="card animate__animated animate__fadeInRight p-4 text-justify">
-                                <p>Soy un desarrollador web Full Stack con experiencia en PHP, HTML, Bootstrap, SQL
-                                    (MySQL y
-                                    MariaDB), AJAX y servicios en la nube. Actualmente trabajo en Idrix como
-                                    desarrollador y soporte
-                                    para la empresa Sycof, uno de los principales clientes. Me apasiona crear soluciones
-                                    tecnológicas eficientes y seguras, y tengo experiencia en alojamiento gratuito de
-                                    aplicaciones
-                                    web en la nube.</p>
+                                <p>Soy Juan Carlos Yasig, desarrollador web Full Stack enfocado en crear soluciones
+                                    claras, funcionales y escalables. Trabajo con PHP, Laravel, Livewire, HTML, CSS,
+                                    JavaScript, Bootstrap, SQL, AJAX y servicios en la nube. Actualmente cuento con
+                                    experiencia profesional en Idrix Technology S.A., donde he desarrollado, probado y
+                                    dado soporte a sistemas para clientes como Sycof, Agrilatexa y Cerámicas al Costo.
+                                    Además, lidero como CTO un sistema contable multiempresa centralizado, participando
+                                    en la estrategia tecnológica, arquitectura, mantenimiento y desarrollo de nuevas
+                                    funcionalidades. Me interesa construir desde sistemas internos robustos hasta
+                                    landing pages y sitios web publicados en la nube, cuidando tanto la parte técnica
+                                    como la experiencia visual del usuario.</p>
                             </div>
                         </div>
 
@@ -206,8 +173,11 @@
                     <h2 class="section-title animate__animated animate__fadeInLeft">Servicios a ofrecer</h2>
                     <div class="d-flex flex-wrap gap-2 animate__animated animate__fadeInRight">
                         <span class="badge badge-tech">Desarrollo Web Full Stack</span>
+                        <span class="badge badge-tech">Websites o Landing Pages</span>
+                        <span class="badge badge-tech">Landing Pages</span>
                         <span class="badge badge-tech">Gestión de Bases de Datos</span>
                         <span class="badge badge-tech">Despliegue en la Nube</span>
+                        <span class="badge badge-tech">Administrador de servidores</span>
                         <span class="badge badge-tech">Soporte Técnico</span>
                     </div>
                 </section>
@@ -217,13 +187,19 @@
                     <div class="card animate__animated animate__fadeInRight p-4 text-justify">
                         <h5 class="card-title">Idrix Technology S.A.</h5>
                         <p class="card-text"><strong>Rol:</strong> Full Stack Developer y Testing</p>
-                        <p class="card-text"><strong>Duración:</strong> 1 año (actualmente trabajando)</p>
+                        <p class="card-text"><strong>Duración:</strong> 1 año y 6 meses</p>
                         <p class="card-text"><strong>Responsabilidades:</strong> Desarrollo y soporte para Sycof,
                             Agrilatexa y Ceramicas al Costo, gestión de bases
-                            de datos SQL y desarrollo de aplicaciones web bajo la empresa de Idrix Technology.</p>
+                            de datos SQL y desarrollo de aplicaciones web bajo la empresa de Idrix Technology S.A.</p>
+                    </div>
+                    <br>
+                    <div class="card animate__animated animate__fadeInRight p-4 text-justify">
+                        <h5 class="card-title">Sistema contable multiempresa centralizado anonimo</h5>
+                        <p class="card-text"><strong>Rol: </strong>CTO (Director de Tecnologías)</p>
+                        <p class="card-text"><strong>Duración:</strong> 7 meses (actualmente trabajando)</p>
+                        <p class="card-text"><strong>Responsabilidades:</strong> Liderazgo y gestión de proyectos tecnológicos en el sistema contable multiempresa centralizado. Tambien participación en la definición de estrategias tecnológicas y el desarrollo de soluciones innovadoras. Tambien programación y mantenimiento de aplicaciones web.</p>
                     </div>
                 </section>
-
 
 
                 <section id="education" class="container-fluid my-5" style="text-align: left;">
@@ -284,22 +260,45 @@
                                 <h5>"Greenesse"</h5>
                                 <p class="text-justify">Desarrollo y despliegue de una web informativa alojada en
                                     Vercel, dedicada a promover la salud integral y el bienestar.<br>
-                                    <a href="https://github.com/JuanitoYasig/Greenesse" target="_blank"
-                                        style="color:var(--text-accent)">Repositorio Git</a>
+                                    <a href="https://greenesse.vercel.app" target="_blank"
+                                        style="color:var(--text-accent)">Ver sitio web</a>
                                 </p>
                             </div>
                         </div>
-                        <!-- <div class="col-md-4 mb-4">
+                        <div class="col-md-6 mb-4">
                             <div class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
                                 data-target="#modalProyecto3" style="cursor:pointer;">
-                                <h5>Licorería online</h5>
-                                <p>Desarrollo de e-commerce para licorería, alojada en Vercel.<br>
-                                    <a href="https://github.com/juanelocy/licoreria-vercel" target="_blank"
-                                        style="color:var(--text-accent)">Repositorio Git</a>
+                                <h5>Sistema Contable Centralizado</h5>
+                                <p class="text-justify">Sistema web para centralizar procesos contables, consultas, facturacion electronica,
+                                    registros y seguimiento administrativo desde una sola plataforma.<br>
+                                    <span style="color:var(--text-accent)">Sistema interno</span>
                                 </p>
                             </div>
-                        </div> -->
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
+                                data-target="#modalProyecto4" style="cursor:pointer;">
+                                <h5>PC Repair SD</h5>
+                                <p class="text-justify">Página web informativa para servicios de reparación y soporte
+                                    técnico de computadoras, publicada en Netlify.<br>
+                                    <a href="https://pc-repair-sd.netlify.app/" target="_blank"
+                                        style="color:var(--text-accent)">Ver sitio web</a>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
+                                data-target="#modalProyecto5" style="cursor:pointer;">
+                                <h5>Encebollados La Providencia</h5>
+                                <p class="text-justify">Sitio web para restaurante de comida ecuatoriana, enfocado en
+                                    presentar marca, menú, ubicación y canales de contacto.<br>
+                                    <a href="https://encebollados-laprovidencia.netlify.app/" target="_blank"
+                                        style="color:var(--text-accent)">Ver sitio web</a>
+                                </p>
+                            </div>
+                        </div>
                     </div>
+                </section>
 
                     <!-- Modal Proyecto 1 -->
                     <div class="modal fade border-radius" id="modalProyecto1" tabindex="-1" role="dialog"
@@ -344,7 +343,6 @@
                             </div>
                         </div>
                     </div>
-            </div>
 
             <!-- Modal Proyecto 2 -->
             <div class="modal fade border-radius" id="modalProyecto2" tabindex="-1" role="dialog"
@@ -400,38 +398,156 @@
             </div>
 
             <!-- Modal Proyecto 3 -->
-            <div class="modal fade" id="modalProyecto3" tabindex="-1" role="dialog"
+            <div class="modal fade border-radius" id="modalProyecto3" tabindex="-1" role="dialog"
                 aria-labelledby="modalProyecto3Label" aria-hidden="true">
                 <div class="modal-dialog modal-lg" role="document">
                     <div class="modal-content" style="color:#232526;">
-                        <div class="modal-header">
-                            <h5 class="modal-title" id="modalProyecto3Label">Licorería online</h5>
+                        <div class="modal-header" style="background: var(--card-bg);">
+                            <h5 class="modal-title" style="color: var(--text-main);" id="modalProyecto3Label">
+                                Sistema Contable Centralizado</h5>
                             <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
                                 <span aria-hidden="true">&times;</span>
                             </button>
                         </div>
-                        <div class="modal-body">
-                            <p>Desarrollo de una tienda online para licorería, con catálogo de productos,
-                                carrito de compras y sistema de pedidos. El proyecto está alojado en Vercel y
-                                utiliza tecnologías modernas para e-commerce.</p>
-                            <p><strong>Tecnologías:</strong> HTML, CSS, Bootstrap, JavaScript, Vercel</p>
-                            <a href="https://github.com/juanelocy/licoreria-vercel" target="_blank"
-                                style="color:var(--text-accent)">Ver repositorio en GitHub</a>
+                        <div class="modal-body" style="text-align: justify;">
+                            <p><strong>Resumen:</strong> Sistema web orientado a centralizar la gestión contable y
+                                administrativa, permitiendo organizar registros, consultas, control de información y
+                                seguimiento de procesos desde una sola plataforma. El objetivo principal fue reducir la
+                                dispersión de datos y facilitar el acceso ordenado a la información operativa. Sin olvidar que permite facturacion electrónica.</p>
+                            <p><strong>Tecnologías y lenguajes:</strong> PHP, MySQL/MariaDB, HTML, CSS, Bootstrap,
+                                JavaScript, AJAX</p>
+                            <div class="row">
+                                <div class="col-md-12 mb-3">
+                                    <div class="card">
+                                        <div class="card-header text-center"
+                                            style="background:var(--card-accent);color:#232526;">
+                                            Vista principal
+                                        </div>
+                                        <div class="card-body text-center">
+                                            <img src="imagenes/sistemacontable.png"
+                                                alt="Sistema Contable Centralizado Captura" class="img-fluid"
+                                                style="max-height:240px; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-            </section>
 
+            <!-- Modal Proyecto 4 -->
+            <div class="modal fade border-radius" id="modalProyecto4" tabindex="-1" role="dialog"
+                aria-labelledby="modalProyecto4Label" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content" style="color:#232526;">
+                        <div class="modal-header" style="background: var(--card-bg);">
+                            <h5 class="modal-title" style="color: var(--text-main);" id="modalProyecto4Label">
+                                PC Repair SD - Página web de servicios técnicos</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body" style="text-align: justify;">
+                            <p><strong>Resumen:</strong> Sitio web publicado en Netlify para presentar servicios de
+                                reparación, mantenimiento y soporte técnico de computadoras. La página está pensada para
+                                comunicar rápidamente los servicios disponibles, generar confianza con una estructura
+                                clara y facilitar el contacto con posibles clientes.</p>
+                            <p><strong>Tecnologías y lenguajes:</strong> HTML, CSS, JavaScript, Bootstrap, Netlify</p>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-header text-center"
+                                            style="background:var(--card-accent);color:#232526;">
+                                            Página principal
+                                        </div>
+                                        <div class="card-body text-center">
+                                            <img src="imagenes/pcrepair.png" alt="PC Repair SD Captura"
+                                                class="img-fluid"
+                                                style="max-height:240px; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-header text-center"
+                                            style="background:var(--card-accent);color:#232526;">
+                                            Navegación interna
+                                        </div>
+                                        <div class="card-body text-center">
+                                            <img src="imagenes/pcrepair2.png" alt="PC Repair SD Captura"
+                                                class="img-fluid"
+                                                style="max-height:240px; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://pc-repair-sd.netlify.app/" target="_blank" style="color: black">Ver sitio
+                                web</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-        </div>
+            <!-- Modal Proyecto 5 -->
+            <div class="modal fade border-radius" id="modalProyecto5" tabindex="-1" role="dialog"
+                aria-labelledby="modalProyecto5Label" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content" style="color:#232526;">
+                        <div class="modal-header" style="background: var(--card-bg);">
+                            <h5 class="modal-title" style="color: var(--text-main);" id="modalProyecto5Label">
+                                Encebollados La Providencia - Sitio web gastronómico</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body" style="text-align: justify;">
+                            <p><strong>Resumen:</strong> Página web para un emprendimiento gastronómico ecuatoriano,
+                                diseñada para mostrar la identidad del local, platos principales, información de
+                                contacto y presencia digital. El proyecto prioriza una navegación sencilla, visuales
+                                apetitosos y acceso rápido a datos importantes para los clientes.</p>
+                            <p><strong>Tecnologías y lenguajes:</strong> HTML, CSS, JavaScript, Bootstrap, Netlify</p>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-header text-center"
+                                            style="background:var(--card-accent);color:#232526;">
+                                            Página principal
+                                        </div>
+                                        <div class="card-body text-center">
+                                            <img src="imagenes/laprovidencia.png"
+                                                alt="Encebollados La Providencia Captura" class="img-fluid"
+                                                style="max-height:240px; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="card">
+                                        <div class="card-header text-center"
+                                            style="background:var(--card-accent);color:#232526;">
+                                            Navegación interna
+                                        </div>
+                                        <div class="card-body text-center">
+                                            <img src="imagenes/laprovidencia2.png"
+                                                alt="Encebollados La Providencia Captura" class="img-fluid"
+                                                style="max-height:240px; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://encebollados-laprovidencia.netlify.app/" target="_blank"
+                                style="color: black">Ver sitio web</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                </div>
+
+                <footer class="container-fluid text-center py-4">
+                    <p>&copy; 2024 Juan Yasig - Todos los derechos reservados</p>
+                </footer>
+            </main>
     </div>
-    </div>
-
-
-    <footer class="container-fluid text-center py-4">
-        <p>&copy; 2024 Juan Yasig - Todos los derechos reservados</p>
-    </footer>
 
     <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
