@@ -1,667 +1,1253 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portafolio - Juan Carlos Yasig</title>
     <meta name="description"
-        content="Portafolio profesional de Juan Carlos Yasig, desarrollador Full Stack especializado en Laravel, SQL, SaaS, IA aplicada y despliegue en la nube.">
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+        content="Portafolio profesional de Juan Carlos Yasig Montenegro, Ingeniero en Tecnologías de la Información y Desarrollador Full Stack. Sistemas SaaS, Laravel, PostgreSQL, Java, IA aplicada y servicios web en Cervel (cervel.link).">
+    <link rel="canonical" href="https://juan-yasig-portafolio.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Juan Carlos Yasig — Ingeniero Full Stack y Cervel">
+    <meta property="og:description"
+        content="Desarrollo de sistemas SaaS multiempresa, aplicaciones web a medida, bases de datos SQL, IA aplicada y diseño web en cervel.link.">
+    <meta property="og:url" content="https://juan-yasig-portafolio.vercel.app/">
+    <meta property="og:image" content="imagenes/cervel/diosa-desktop.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Favicon anterior restaurado según indicación del usuario -->
+    <link rel="shortcut icon" href="imagenes/perfil.jpg" type="image/x-icon">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="shortcut icon" href="imagenes/perfil.jpg" type="image/x-icon">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Madimi+One&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fragment+Mono&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
-    <div class="portfolio-shell text-center">
-        <aside id="parte_izquierda">
-            <header class="profile-header">
-                <img src="imagenes/perfil2.png" alt="Foto de perfil de Juan Carlos Yasig"
-                    class="profile-pic animate__animated animate__fadeInDown">
-                <p class="profile-kicker animate__animated animate__fadeInDown">Disponible para oportunidades tech</p>
-                <h1 class="text-name animate__animated animate__fadeInDown">Ing. Juan Carlos Yasig</h1>
-                <p class="lead animate__animated animate__fadeInUp">Full Stack Developer | Laravel, SaaS, SQL e IA aplicada
-                </p>
-            </header>
-
-            <div class="sidebar-block animate__animated animate__fadeInUp">
-                <div class="contact-card">
-                    <span class="contact-icon">
-                        <img src="iconos/llamada-telefonica.svg" alt="Teléfono" width="24" height="24">
-                    </span>
-                    <div>
-                        <small>Contacto directo</small>
-                        <strong id="phoneText">+593 967 212 283</strong>
-                    </div>
-                </div>
-
-                <div class="sidebar-actions">
-                    <a href="cvsegundaversion.pdf" target="_blank" class="action-btn primary">Descargar CV</a>
-                    <a href="mailto:juanchoyasig@gmail.com" class="action-btn">Enviar correo</a>
-                </div>
-
-                <div class="social-list" aria-label="Redes sociales">
-                    <a href="https://www.facebook.com/junior.yasig.9" target="_blank" class="social-anim"
-                        data-toggle="tooltip" title="Facebook">
-                        <span class="social-icon"><img src="iconos/fb.png" alt="Facebook"></span>
-                    </a>
-                    <a href="https://instagram.com/juanelocy" target="_blank" class="social-anim" data-toggle="tooltip"
-                        title="Instagram">
-                        <span class="social-icon"><img src="iconos/ig.png" alt="Instagram"></span>
-                    </a>
-                    <a href="https://github.com/juanelocy" target="_blank" class="social-anim" data-toggle="tooltip"
-                        title="GitHub">
-                        <span class="social-icon"><img src="iconos/gh.png" alt="GitHub"></span>
-                    </a>
-                    <a href="https://linkedin.com/in/juancarlosyasig" target="_blank" class="social-anim"
-                        data-toggle="tooltip" title="LinkedIn">
-                        <span class="social-icon"><img src="iconos/linkedin.png" alt="LinkedIn"></span>
-                    </a>
-                    <a href="https://wa.me/593967212283?text=Hola%20Juan%2C%20te%20contacto%20desde%20tu%20portafolio"
-                        target="_blank" class="social-anim" data-toggle="tooltip" title="WhatsApp">
-                        <span class="social-icon"><img src="iconos/wh.png" alt="WhatsApp"></span>
-                    </a>
-                    <a href="mailto:juanchoyasig@gmail.com" class="social-anim" data-toggle="tooltip" title="Correo">
-                        <span class="social-icon"><img src="iconos/email.png" alt="Correo"></span>
-                    </a>
-                </div>
-            </div>
-
-            <section class="sidebar-block sidebar-summary">
-                <h2 class="title-left">Resumen</h2>
-                <ul>
-                    <li>Ingeniería en Tecnologías de la Información - ESPE</li>
-                    <li>Experiencia en Laravel, SQL, QA, Linux y despliegue en VPS</li>
-                    <li>Certificaciones en IA, SQL, DevOps, GitHub Copilot y desarrollo backend</li>
-                </ul>
-            </section>
-
-            <section class="sidebar-block">
-                <h2 class="title-left">Stack principal</h2>
-                <div class="sidebar-tags">
-                    <span class="badge badge-tech">PHP</span>
-                    <span class="badge badge-tech">Laravel</span>
-                    <span class="badge badge-tech">Livewire</span>
-                    <span class="badge badge-tech">JavaScript</span>
-                    <span class="badge badge-tech">Tailwind</span>
-                    <span class="badge badge-tech">Bootstrap</span>
-                    <span class="badge badge-tech">MySQL</span>
-                    <span class="badge badge-tech">PostgreSQL</span>
-                    <span class="badge badge-tech">Python</span>
-                    <span class="badge badge-tech">GitHub</span>
-                    <span class="badge badge-tech">Linux</span>
-                    <span class="badge badge-tech">VPS</span>
-                </div>
-            </section>
-        </aside>
-
-        <main id="parte_derecha" data-spy="scroll" data-target="#navbar" data-offset="90">
-            <nav id="navbar" class="navbar navbar-expand-lg navbar-dark portfolio-navbar">
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegacion">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ml-auto">
-                        <li class="nav-item"><a class="nav-link" href="#about">Perfil</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#certifications">Certificaciones</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
-                    </ul>
-                </div>
+    <!-- ======================================================================
+         Header limpio: enlaces a la izquierda, modo + Descargar CV a la derecha
+         ====================================================================== -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <nav class="nav-links" aria-label="Navegación principal">
+                <a href="#perfil" class="active">Perfil</a>
+                <a href="#cervel">Cervel</a>
+                <a href="#stack">Stack</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#certificaciones">Certificaciones</a>
+                <a href="#contacto">Contacto</a>
             </nav>
 
-            <div class="portfolio-content">
-                <section id="about" class="hero-section">
-                    <div class="hero-copy animate__animated animate__fadeInLeft">
-                        <span class="section-eyebrow">Portafolio profesional</span>
-                        <h2>Desarrollo soluciones web completas, desde la arquitectura hasta el despliegue.</h2>
-                        <p>
-                            Soy desarrollador Full Stack con experiencia en sistemas SaaS, facturación electrónica,
-                            automatización de procesos, QA, bases de datos SQL y despliegue en servidores Linux. Trabajo
-                            principalmente con Laravel, PHP, JavaScript, MySQL/PostgreSQL y herramientas de IA aplicada
-                            al desarrollo.
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+                    <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                    <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </button>
+                <a href="cv_juan_yasig_tecnologias.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Descargar CV</a>
+                <button id="menuToggle" class="icon-btn nav-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobileDrawer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Menú móvil">
+        <nav>
+            <a href="#perfil">Perfil</a>
+            <a href="#cervel">Cervel</a>
+            <a href="#stack">Stack</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#certificaciones">Certificaciones</a>
+            <a href="#contacto">Contacto</a>
+            <a href="cv_juan_yasig_tecnologias.pdf" target="_blank" rel="noopener noreferrer">Descargar CV (PDF)</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- ==================================================================
+             HERO ABIERTO CON ATMÓSFERA PASTEL (#perfil)
+             ================================================================== -->
+        <section id="perfil" class="hero-section">
+            <div class="hero-atmosphere" aria-hidden="true">
+                <div class="pastel-orb blue"></div>
+                <div class="pastel-orb yellow"></div>
+                <div class="pastel-orb mint"></div>
+                <div class="pastel-orb coral"></div>
+            </div>
+
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-copy">
+                        <div class="hero-pills">
+                            <span class="pill pill-green">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                Disponible para proyectos tech
+                            </span>
+                            <span class="pill pill-yellow">Santo Domingo, Ecuador</span>
+                        </div>
+
+                        <h1 class="hero-title" aria-label="Ingeniería Full Stack que convierte ideas en sistemas reales.">
+                            <span class="word-reveal"><span style="--i:0">Ingeniería</span></span>
+                            <span class="word-reveal"><span style="--i:1" class="accent-word">Full</span></span>
+                            <span class="word-reveal"><span style="--i:2" class="accent-word">Stack</span></span>
+                            <span class="word-reveal"><span style="--i:3">que</span></span>
+                            <span class="word-reveal"><span style="--i:4">convierte</span></span>
+                            <span class="word-reveal"><span style="--i:5">ideas</span></span>
+                            <span class="word-reveal"><span style="--i:6">en</span></span>
+                            <span class="word-reveal"><span style="--i:7">sistemas</span></span>
+                            <span class="word-reveal"><span style="--i:8">reales.</span></span>
+                        </h1>
+
+                        <p class="hero-desc">
+                            Soy <strong>Juan Carlos Yasig Montenegro</strong>, Ingeniero en Tecnologías de la Información (ESPE).
+                            Desarrollo plataformas SaaS multiempresa, facturación electrónica (SRI), sistemas administrativos,
+                            APIs REST, bases de datos SQL e integraciones con IA. Además, impulso sitios web rápidos desde
+                            <a href="https://www.cervel.link" target="_blank" rel="noopener noreferrer" class="inline-link">Cervel</a>.
                         </p>
+
                         <div class="hero-actions">
-                            <a href="#projects" class="action-btn primary">Ver proyectos</a>
-                            <a href="#certifications" class="action-btn">Ver certificados</a>
-                        </div>
-                    </div>
-                    <div class="impact-grid animate__animated animate__fadeInRight">
-                        <article class="impact-card">
-                            <strong>+1.5 años</strong>
-                            <span>en desarrollo, soporte y QA</span>
-                        </article>
-                        <article class="impact-card">
-                            <strong>+18</strong>
-                            <span>certificados verificados</span>
-                        </article>
-                        <article class="impact-card">
-                            <strong>SaaS</strong>
-                            <span>multiempresa en nube</span>
-                        </article>
-                        <article class="impact-card">
-                            <strong>Full Stack</strong>
-                            <span>Laravel, SQL, APIs y despliegue</span>
-                        </article>
-                    </div>
-                </section>
-
-                <section id="services" class="container-fluid section-block">
-                    <h2 class="section-title animate__animated animate__fadeInLeft">Servicios y fortalezas</h2>
-                    <div class="service-grid animate__animated animate__fadeInRight">
-                        <article class="service-card">
-                            <h3>Desarrollo Full Stack</h3>
-                            <p>Sistemas web con Laravel, Blade, Livewire, JavaScript, autenticación, roles, módulos y
-                                paneles administrativos.</p>
-                        </article>
-                        <article class="service-card">
-                            <h3>Bases de datos y backend</h3>
-                            <p>Diseño relacional, consultas SQL, lógica de negocio, APIs, carga de archivos y procesos
-                                internos seguros.</p>
-                        </article>
-                        <article class="service-card">
-                            <h3>Cloud y despliegue</h3>
-                            <p>Publicación en VPS, Netlify y Vercel, administración Linux, Git/GitHub y configuración de
-                                entornos de producción.</p>
-                        </article>
-                        <article class="service-card">
-                            <h3>IA aplicada al desarrollo</h3>
-                            <p>Uso de GitHub Copilot, prompt engineering, agentes IA y automatización para mejorar flujo
-                                de trabajo y productividad.</p>
-                        </article>
-                    </div>
-                </section>
-
-                <section id="experience" class="container-fluid section-block">
-                    <h2 class="section-title animate__animated animate__fadeInLeft">Experiencia profesional</h2>
-                    <div class="timeline">
-                        <article class="timeline-item animate__animated animate__fadeInRight">
-                            <div class="timeline-meta">
-                                <span>Presente</span>
-                                <strong>8 meses</strong>
-                            </div>
-                            <div class="timeline-content">
-                                <h3>Desarrollador Full Stack - Sistema Contable Multiempresa SaaS</h3>
-                                <p class="role-label">Freelance | Laravel, MySQL, XML, SRI, VPS Contabo</p>
-                                <ul>
-                                    <li>Diseño de arquitectura multiempresa para separar y proteger información de varias
-                                        compañías dentro de una sola plataforma.</li>
-                                    <li>Implementación de lógica para validación, generación y firma de documentos XML
-                                        como facturas y notas de crédito.</li>
-                                    <li>Administración de servidor Linux, compilación de assets con Vite/pnpm y
-                                        configuración de entorno de producción.</li>
-                                </ul>
-                            </div>
-                        </article>
-
-                        <article class="timeline-item animate__animated animate__fadeInRight">
-                            <div class="timeline-meta">
-                                <span>Freelance</span>
-                                <strong>7 meses</strong>
-                            </div>
-                            <div class="timeline-content">
-                                <h3>Consultor Tecnológico y Desarrollador Web</h3>
-                                <p class="role-label">Sistemas a medida, automatización, sitios comerciales</p>
-                                <ul>
-                                    <li>Desarrollo de sistema legal para bufete de abogados con Laravel, Blade,
-                                        JavaScript, agenda, roles, permisos y gestión documental.</li>
-                                    <li>Integración de notificaciones con Brevo y manejo seguro de documentos PDF, Excel,
-                                        XML e imágenes.</li>
-                                    <li>Construcción de webs comerciales responsivas con catálogos, carrito, horarios,
-                                        códigos QR y despliegue en Netlify.</li>
-                                </ul>
-                            </div>
-                        </article>
-
-                        <article class="timeline-item animate__animated animate__fadeInRight">
-                            <div class="timeline-meta">
-                                <span>Idrix Technology S.A.</span>
-                                <strong>1 año 6 meses</strong>
-                            </div>
-                            <div class="timeline-content">
-                                <h3>Desarrollador y Analista de Pruebas</h3>
-                                <p class="role-label">Presencial / Freelance | Desarrollo, SQL, QA y documentación</p>
-                                <ul>
-                                    <li>Mantenimiento y creación de módulos personalizados para clientes como Sycof,
-                                        Agrilatexa y Cerámicas al Costo.</li>
-                                    <li>Optimización de consultas, procedimientos y estructuras de bases de datos SQL.
-                                    </li>
-                                    <li>Ejecución de pruebas, depuración de funcionalidades y elaboración de
-                                        documentación técnica para usuarios finales.</li>
-                                </ul>
-                            </div>
-                        </article>
-                    </div>
-                </section>
-
-                <section id="projects" class="container-fluid section-block">
-                    <h2 class="section-title animate__animated animate__fadeInLeft">Proyectos destacados</h2>
-                    <div class="projects-grid">
-                        <article class="project-card featured animate__animated animate__fadeInUp" data-toggle="modal"
-                            data-target="#modalProyecto3">
-                            <img src="imagenes/sistemacontable.png" alt="Captura del sistema contable multiempresa">
-                            <div class="project-body">
-                                <span class="project-type">SaaS interno</span>
-                                <h3>Sistema Contable Multiempresa</h3>
-                                <p>Plataforma en nube para centralizar procesos contables, facturación electrónica,
-                                    consultas y seguimiento administrativo.</p>
-                                <div class="project-tags">
-                                    <span>Laravel</span><span>MySQL</span><span>VPS</span><span>SRI</span>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
-                            data-target="#modalProyecto1">
-                            <img src="imagenes/iteracion5.png" alt="Captura de Fortify AI">
-                            <div class="project-body">
-                                <span class="project-type">Ciberseguridad + IA</span>
-                                <h3>Fortify AI</h3>
-                                <p>Escaneo de vulnerabilidades con Nmap y análisis asistido por inteligencia artificial
-                                    para proponer mitigaciones.</p>
-                                <div class="project-tags">
-                                    <span>PHP</span><span>Python</span><span>Nmap</span><span>IA</span>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card animate__animated animate__fadeInUp">
-                            <img src="imagenes/image.png" alt="Captura de sitio web comercial PC Repair">
-                            <div class="project-body">
-                                <span class="project-type">Sistema web a medida</span>
-                                <h3>Soluciones comerciales y sistema legal</h3>
-                                <p>Automatización de flujos legales, manejo documental, notificaciones y webs
-                                    comerciales con catálogo, carrito y QR.</p>
-                                <div class="project-tags">
-                                    <span>Laravel</span><span>Brevo</span><span>JS</span><span>Netlify</span>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
-                            data-target="#modalProyecto2">
-                            <img src="imagenes/greenesse1.png" alt="Captura del sitio Greenesse">
-                            <div class="project-body">
-                                <span class="project-type">Sitio web informativo</span>
-                                <h3>Greenesse</h3>
-                                <p>Web sobre salud integral y bienestar, con estructura responsiva, contenido temático y
-                                    despliegue en Vercel.</p>
-                                <div class="project-tags">
-                                    <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>Vercel</span>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
-                            data-target="#modalProyecto4">
-                            <img src="imagenes/pcrepair.png" alt="Captura de PC Repair SD">
-                            <div class="project-body">
-                                <span class="project-type">Servicios técnicos</span>
-                                <h3>PC Repair SD</h3>
-                                <p>Sitio web para servicios de reparación, soporte técnico, productos y generación de
-                                    confianza comercial.</p>
-                                <div class="project-tags">
-                                    <span>HTML</span><span>CSS</span><span>JS</span><span>Netlify</span>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card animate__animated animate__fadeInUp" data-toggle="modal"
-                            data-target="#modalProyecto5">
-                            <img src="imagenes/laprovidencia.png" alt="Captura de Encebollados La Providencia">
-                            <div class="project-body">
-                                <span class="project-type">Restaurante</span>
-                                <h3>Encebollados La Providencia</h3>
-                                <p>Sitio gastronómico para presentar marca, menú, ubicación y canales de contacto de
-                                    forma clara.</p>
-                                <div class="project-tags">
-                                    <span>HTML</span><span>CSS</span><span>JS</span><span>Netlify</span>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-                </section>
-
-                <section id="certifications" class="container-fluid section-block">
-                    <h2 class="section-title animate__animated animate__fadeInLeft">Certificaciones y formación</h2>
-                    <div class="certification-intro animate__animated animate__fadeInRight">
-                        <p>
-                            Las credenciales están organizadas por foco profesional. Las más relevantes para
-                            reclutamiento aparecen como destacadas y el resto se puede filtrar por área.
-                        </p>
-                        <div class="cert-stats">
-                            <span><strong>IA y Copilot</strong> DataCamp / SkillQuest</span>
-                            <span><strong>SQL</strong> DataCamp</span>
-                            <span><strong>Backend</strong> Fundación Carlos Slim / Idrix</span>
+                            <a href="cv_juan_yasig_tecnologias.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Descargar CV (PDF)</a>
+                            <a href="#proyectos" class="btn btn-tonal">Ver proyectos</a>
+                            <a href="https://www.cervel.link" target="_blank" rel="noopener noreferrer" class="btn">Visitar cervel.link</a>
                         </div>
                     </div>
 
-                    <div class="cert-featured">
-                        <article class="cert-highlight">
-                            <span>Credencial fuerte</span>
-                            <h3>SQL Associate</h3>
-                            <p>DataCamp - Agosto 2026</p>
-                            <a href="certificados/SQLAssociate.pdf" target="_blank">Ver certificado</a>
-                        </article>
-                        <article class="cert-highlight">
-                            <span>IA aplicada</span>
-                            <h3>GitHub Copilot Fundamentals (GH-300)</h3>
-                            <p>DataCamp - 5 horas</p>
-                            <a href="certificados/fundamentosGithubCopilot.pdf" target="_blank">Ver certificado</a>
-                        </article>
-                        <article class="cert-highlight">
-                            <span>Cloud / DevOps</span>
-                            <h3>Introducción a DevOps</h3>
-                            <p>Microsoft Learn - Septiembre 2026</p>
-                            <a href="certificados/IntroduccionDevOpsMicrosoft.pdf" target="_blank">Ver certificado</a>
-                        </article>
-                    </div>
-
-                    <div class="filter-bar" role="group" aria-label="Filtrar certificados">
-                        <button class="filter-btn active" type="button" data-filter="all">Todos</button>
-                        <button class="filter-btn" type="button" data-filter="ia">IA</button>
-                        <button class="filter-btn" type="button" data-filter="sql">SQL</button>
-                        <button class="filter-btn" type="button" data-filter="backend">Backend</button>
-                        <button class="filter-btn" type="button" data-filter="devops">DevOps</button>
-                        <button class="filter-btn" type="button" data-filter="digital">Digital</button>
-                    </div>
-
-                    <div class="cert-grid" id="certGrid">
-                        <article class="cert-card" data-category="sql">
-                            <h3>SQL Associate</h3>
-                            <p>DataCamp | 30 agosto 2026</p>
-                            <span>ID: SQA0010785368447</span>
-                            <a href="certificados/SQLAssociate.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="sql">
-                            <h3>Intermediate SQL</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>4 horas</span>
-                            <a href="certificados/SQLIntermedio.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="sql">
-                            <h3>Introduction to SQL</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>2 horas</span>
-                            <a href="certificados/introduccionSQL.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>Advanced AI-Assisted Coding</h3>
-                            <p>DataCamp | 30 agosto 2026</p>
-                            <span>1 hora 30 minutos</span>
-                            <a href="certificados/avanzadoAsistenciaIaParaDesarrolladores.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>AI-Assisted Coding for Developers</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>1 hora 30 minutos</span>
-                            <a href="certificados/asistenciaIACodigoParaDesarrolladores.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>Software Development with GitHub Copilot</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>1 hora 30 minutos</span>
-                            <a href="certificados/desarrolloSoftwareConGithubCopilot.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>GitHub Copilot Fundamentals (GH-300)</h3>
-                            <p>DataCamp | 30 agosto 2026</p>
-                            <span>5 horas</span>
-                            <a href="certificados/fundamentosGithubCopilot.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>Understanding Prompt Engineering</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>1 hora</span>
-                            <a href="certificados/ingenieriaEnPrompts.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>Introduction to AI Agents</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>1 hora 30 minutos</span>
-                            <a href="certificados/introduccionAgentesConIA.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>Intermediate ChatGPT</h3>
-                            <p>DataCamp | 30 agosto 2026</p>
-                            <span>1 hora</span>
-                            <a href="certificados/intermedioGPT.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>AI Ethics</h3>
-                            <p>DataCamp | 30 agosto 2026</p>
-                            <span>1 hora</span>
-                            <a href="certificados/eticaDeLaIA.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="ia">
-                            <h3>Generative AI Literacy</h3>
-                            <p>SkillQuest | 12 septiembre 2026</p>
-                            <span>Certificado No. 89153860</span>
-                            <a href="certificados/GenerativeAILiteracy.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="backend">
-                            <h3>Desarrollador Back-end</h3>
-                            <p>Fundación Carlos Slim | 27 octubre 2024</p>
-                            <span>106 horas</span>
-                            <a href="certificados/desarrolladorBackend.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="backend">
-                            <h3>Control de versiones</h3>
-                            <p>Fundación Carlos Slim | 3 noviembre 2024</p>
-                            <span>21 horas</span>
-                            <a href="certificados/controlDeVersiones.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="backend">
-                            <h3>Gestiona tu portafolio como desarrollador</h3>
-                            <p>Fundación Carlos Slim | 2 noviembre 2024</p>
-                            <span>22 horas</span>
-                            <a href="certificados/gestionaPortafolioComoDesarrollador.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="backend">
-                            <h3>Introduction to Python</h3>
-                            <p>DataCamp | 29 agosto 2026</p>
-                            <span>4 horas</span>
-                            <a href="certificados/introduccionPython.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="devops">
-                            <h3>Introducción a DevOps</h3>
-                            <p>Microsoft Learn | 10 septiembre 2026</p>
-                            <span>Formación Microsoft</span>
-                            <a href="certificados/IntroduccionDevOpsMicrosoft.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="digital">
-                            <h3>Comercio digital</h3>
-                            <p>Fundación Carlos Slim | 12 agosto 2026</p>
-                            <span>52 horas</span>
-                            <a href="certificados/comercioDigital.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                        <article class="cert-card" data-category="digital">
-                            <h3>Tu negocio en Internet</h3>
-                            <p>Fundación Carlos Slim | 29 julio 2026</p>
-                            <span>12 horas</span>
-                            <a href="certificados/tuNegocioEnInternet.pdf" target="_blank">Ver PDF</a>
-                        </article>
-                    </div>
-                </section>
-
-                <section id="contact" class="container-fluid section-block">
-                    <div class="contact-panel">
-                        <div>
-                            <span class="section-eyebrow">Contacto</span>
-                            <h2>¿Buscas un perfil Full Stack con enfoque práctico?</h2>
-                            <p>Estoy listo para colaborar en sistemas web, automatización de procesos, mantenimiento de
-                                plataformas, QA, despliegue y proyectos con Laravel, SQL e IA aplicada.</p>
-                        </div>
-                        <div class="contact-panel-actions">
-                            <a href="mailto:juanchoyasig@gmail.com" class="action-btn primary">Escribirme</a>
-                            <a href="cvsegundaversion.pdf" target="_blank" class="action-btn">Ver CV</a>
-                        </div>
-                    </div>
-                </section>
-
-                <div class="modal fade" id="modalProyecto1" tabindex="-1" role="dialog"
-                    aria-labelledby="modalProyecto1Label" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="modalProyecto1Label">Fortify AI - Ciberseguridad con IA
-                                </h5>
-                                <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
-                            <div class="modal-body">
-                                <p><strong>Resumen:</strong> aplicación web para analizar la seguridad de dispositivos
-                                    en redes locales mediante escaneos automáticos de puertos y servicios con Nmap. El
-                                    sistema valida direcciones IP, ejecuta escaneos rápidos y utiliza IA para analizar
-                                    vulnerabilidades y proponer acciones de mitigación.</p>
-                                <p><strong>Tecnologías:</strong> PHP, Python, Nmap, Google Generative AI, AJAX,
-                                    Bootstrap 5, HTML, CSS y JavaScript.</p>
-                                <img src="imagenes/iteracion5.png" alt="Interfaz principal de Fortify AI"
-                                    class="modal-project-image">
-                                <a href="https://github.com/juanelocy/UIC_Tesis_YasigJuan" target="_blank">Ver
-                                    repositorio en GitHub</a>
+                    <div class="hero-media" data-reveal="scale" data-delay="1">
+                        <div class="portrait-frame">
+                            <img src="imagenes/perfil2.png" alt="Juan Carlos Yasig Montenegro en presentación académica">
+                            <div class="portrait-caption">
+                                <strong>Ing. Juan Carlos Yasig</strong>
+                                <span>Full Stack · Cloud · IA Aplicada · ESPE 2026</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="modal fade" id="modalProyecto2" tabindex="-1" role="dialog"
-                    aria-labelledby="modalProyecto2Label" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="modalProyecto2Label">Greenesse - Página web informativa</h5>
-                                <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
-                            <div class="modal-body">
-                                <p><strong>Resumen:</strong> sitio informativo dedicado a salud integral y bienestar,
-                                    con navegación temática, contenido visual, formularios de contacto y diseño
-                                    responsivo.</p>
-                                <p><strong>Tecnologías:</strong> HTML, CSS, Bootstrap y Vercel.</p>
-                                <div class="modal-gallery">
-                                    <img src="imagenes/greenesse1.png" alt="Página principal de Greenesse">
-                                    <img src="imagenes/greenesse2.png" alt="Navegación interna de Greenesse">
-                                </div>
-                                <a href="https://greenesse.vercel.app" target="_blank">Ver sitio web</a>
-                            </div>
-                        </div>
+                <!-- Métricas abiertas sin cards -->
+                <div class="metrics-strip" data-reveal="up" data-delay="1">
+                    <div class="metric-item">
+                        <div class="metric-value blue" data-count="19">19</div>
+                        <span class="metric-label">Certificados verificados en SQL, IA, Backend y DevOps</span>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-value green">SaaS</div>
+                        <span class="metric-label">Sistema contable multi-tenant con SRI y firma XML</span>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-value yellow">1er Lugar</div>
+                        <span class="metric-label">Concurso de Pósters Científicos — ESPE 2024</span>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-value lavender" data-count="99" data-suffix="/100">99/100</div>
+                        <span class="metric-label">Rendimiento Lighthouse en caso real (Cervel)</span>
                     </div>
                 </div>
 
-                <div class="modal fade" id="modalProyecto3" tabindex="-1" role="dialog"
-                    aria-labelledby="modalProyecto3Label" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="modalProyecto3Label">Sistema Contable Multiempresa SaaS</h5>
-                                <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
-                            <div class="modal-body">
-                                <p><strong>Resumen:</strong> sistema web orientado a centralizar gestión contable,
-                                    consultas, registros, facturación electrónica y seguimiento administrativo desde una
-                                    sola plataforma multiempresa.</p>
-                                <p><strong>Tecnologías:</strong> Laravel, PHP, MySQL/MariaDB, HTML, CSS, Bootstrap,
-                                    JavaScript, AJAX, Linux y VPS.</p>
-                                <img src="imagenes/sistemacontable.png"
-                                    alt="Vista principal del sistema contable multiempresa" class="modal-project-image">
-                            </div>
-                        </div>
+                <!-- Contacto rápido abierto sin card -->
+                <div class="connect-strip" data-reveal="up" data-delay="2">
+                    <div class="connect-items">
+                        <button type="button" class="copy-chip" data-copy="juanchoyasig@gmail.com" title="Copiar correo">
+                            juanchoyasig@gmail.com
+                        </button>
+                        <button type="button" class="copy-chip" data-copy="+593 967 212 283" title="Copiar teléfono">
+                            +593 967 212 283
+                        </button>
+                    </div>
+
+                    <div class="social-row" aria-label="Redes sociales">
+                        <a href="https://github.com/juanelocy" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/juancarlosyasig" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68zm1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/593967212283?text=Hola%20Juan%2C%20te%20contacto%20desde%20tu%20portafolio" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp" title="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zm-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.15 12c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88zm8.41-18.31A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/juanelocy" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/junior.yasig.9" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook" title="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:juanchoyasig@gmail.com" class="social-btn" aria-label="Correo" title="Correo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </a>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="modal fade" id="modalProyecto4" tabindex="-1" role="dialog"
-                    aria-labelledby="modalProyecto4Label" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="modalProyecto4Label">PC Repair SD - Servicios técnicos</h5>
-                                <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
-                            <div class="modal-body">
-                                <p><strong>Resumen:</strong> sitio web para servicios de reparación, mantenimiento,
-                                    soporte técnico y venta de productos, diseñado para comunicar servicios y facilitar
-                                    el contacto.</p>
-                                <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript, Bootstrap y Netlify.</p>
-                                <div class="modal-gallery">
-                                    <img src="imagenes/pcrepair.png" alt="Página principal de PC Repair SD">
-                                    <img src="imagenes/pcrepair2.png" alt="Navegación interna de PC Repair SD">
+        <!-- ==================================================================
+             CERVEL (#cervel) — banda pastel azul con vitrina oficial oscura
+             ================================================================== -->
+        <section id="cervel" class="band band-blue">
+            <div class="container">
+                <div class="cervel-showcase" data-reveal="up">
+                    <div class="cervel-top">
+                        <div class="cervel-brand-lockup">
+                            <svg viewBox="0 0 220 266" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M31 52.5C31 59.4036 25.4036 65 18.5 65C11.5964 65 6 59.4036 6 52.5C6 45.5964 11.5964 40 18.5 40C25.4036 40 31 45.5964 31 52.5Z" stroke-width="10" stroke="currentColor"/>
+                                <path d="M122 248.5C122 255.404 116.404 261 109.5 261C102.596 261 97 255.404 97 248.5C97 241.596 102.596 236 109.5 236C116.404 236 122 241.596 122 248.5Z" stroke-width="10" stroke="currentColor"/>
+                                <path d="M122 17.5C122 24.4036 116.404 30 109.5 30C102.596 30 97 24.4036 97 17.5C97 10.5964 102.596 5 109.5 5C116.404 5 122 10.5964 122 17.5Z" stroke-width="10" stroke="currentColor"/>
+                                <path d="M30 203.5C30 210.404 24.4036 216 17.5 216C10.5964 216 5 210.404 5 203.5C5 196.596 10.5964 191 17.5 191C24.4036 191 30 196.596 30 203.5Z" stroke-width="10" stroke="currentColor"/>
+                                <path d="M127 186.5C127 196.165 119.165 204 109.5 204C99.835 204 92 196.165 92 186.5C92 176.835 99.835 169 109.5 169C119.165 169 127 176.835 127 186.5Z" stroke-width="10" stroke="currentColor"/>
+                                <path d="M215 52.5C215 59.4036 209.404 65 202.5 65C195.596 65 190 59.4036 190 52.5C190 45.5964 195.596 40 202.5 40C209.404 40 215 45.5964 215 52.5Z" stroke-width="10" stroke="currentColor"/>
+                                <path d="M110 237V199.5" stroke-width="15" stroke="currentColor"/>
+                                <path d="M102 26.805C87.6212 41.3281 70.4946 64.624 67.2509 86.3257M67.2509 86.3257C70.8042 62.5531 44.4742 47.6674 27 48M67.2509 86.3257C63.6977 110.098 77.5147 144.781 106.113 175" stroke-width="15" stroke="currentColor"/>
+                                <path d="M112.5 176.373C141.91 147.43 157.511 111.99 152.77 86.9408C148.881 66.3933 133.215 43.3605 119.78 28.183M152.77 86.9408C148.029 61.8916 172.606 44.9937 191.61 47.176" stroke-width="15" stroke="currentColor"/>
+                                <path d="M98 186C34 181 11 133.723 11 61" stroke-width="15" stroke="currentColor"/>
+                                <path d="M121 186C180 182.5 208 135.5 208 61" stroke-width="15" stroke="currentColor"/>
+                                <path d="M98 251.3C74.7918 251.956 34.0394 244.991 22.5 214" stroke-width="15" stroke="currentColor"/>
+                                <path d="M105.5 235.886C95.2142 216.633 69.1743 193.522 30 199.51" stroke-width="15" stroke="currentColor"/>
+                            </svg>
+                            <span class="cervel-brand-name">Cervel</span>
+                        </div>
+                        <a href="https://www.cervel.link" target="_blank" rel="noopener noreferrer" class="cervel-url-pill">
+                            www.cervel.link
+                        </a>
+                    </div>
+
+                    <div class="cervel-grid">
+                        <div class="cervel-copy">
+                            <span class="cervel-kicker">Mi marca y servicio web</span>
+                            <h2>Tu negocio. Su próxima web.</h2>
+                            <p>
+                                A través de <strong>Cervel</strong> diseño, desarrollo, migro y optimizo sitios web,
+                                landings y catálogos modernos enfocados en velocidad, claridad y conversión móvil.
+                                Además, incluye <strong>Cervel Lab</strong> para explorar prototipos visuales interactivos
+                                y exportar propuestas antes de iniciar desarrollo.
+                            </p>
+
+                            <div class="cervel-features">
+                                <div class="cervel-feature">
+                                    <strong>Webs y landings</strong>
+                                    <span>Diseño a medida, responsive y listo para convertir.</span>
                                 </div>
-                                <a href="https://pc-repair-sd.netlify.app/" target="_blank">Ver sitio web</a>
+                                <div class="cervel-feature">
+                                    <strong>Migración y velocidad</strong>
+                                    <span>Optimizamos rendimiento móvil y estructura SEO.</span>
+                                </div>
+                                <div class="cervel-feature">
+                                    <strong>Soporte continuo</strong>
+                                    <span>Actualizaciones, mejoras y acompañamiento técnico.</span>
+                                </div>
+                                <div class="cervel-feature">
+                                    <strong>Cervel Lab</strong>
+                                    <span>Prototipador en vivo con descarga de propuesta PDF.</span>
+                                </div>
+                            </div>
+
+                            <div class="cervel-actions">
+                                <a href="https://www.cervel.link" target="_blank" rel="noopener noreferrer" class="btn btn-cervel">
+                                    Ir a www.cervel.link
+                                </a>
+                                <a href="https://esotericosd.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+                                    Ver caso real
+                                </a>
                             </div>
                         </div>
-                    </div>
-                </div>
 
-                <div class="modal fade" id="modalProyecto5" tabindex="-1" role="dialog"
-                    aria-labelledby="modalProyecto5Label" aria-hidden="true">
-                    <div class="modal-dialog modal-lg" role="document">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <h5 class="modal-title" id="modalProyecto5Label">Encebollados La Providencia</h5>
-                                <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
-                            <div class="modal-body">
-                                <p><strong>Resumen:</strong> sitio gastronómico para presentar identidad del local,
-                                    platos principales, ubicación y canales de contacto de forma clara y responsiva.</p>
-                                <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript, Bootstrap y Netlify.</p>
-                                <div class="modal-gallery">
-                                    <img src="imagenes/laprovidencia.png" alt="Página principal de La Providencia">
-                                    <img src="imagenes/laprovidencia2.png" alt="Navegación interna de La Providencia">
+                        <div class="cervel-visuals">
+                            <div class="cervel-browser">
+                                <div class="cervel-browser-bar" aria-hidden="true">
+                                    <i></i><i></i><i></i>
+                                    <span>esotericosd.com · caso real Cervel</span>
                                 </div>
-                                <a href="https://encebollados-laprovidencia.netlify.app/" target="_blank">Ver sitio
-                                    web</a>
+                                <img src="imagenes/cervel/diosa-desktop.png" alt="Sitio web Diosa de la Fortuna creado con Cervel" loading="lazy">
+                            </div>
+
+                            <div class="cervel-mini-row">
+                                <div class="cervel-lab-card">
+                                    <img src="imagenes/cervel/cervel-lab.webp" alt="Vista previa de Cervel Lab" loading="lazy">
+                                    <div class="cervel-lab-caption">
+                                        <strong>Cervel Lab</strong>
+                                        <span>cervel.link</span>
+                                    </div>
+                                </div>
+
+                                <div class="cervel-lighthouse">
+                                    <span class="cervel-lighthouse-title">Lighthouse · Ref.</span>
+                                    <div class="lh-scores">
+                                        <div class="lh-score"><strong>99</strong><span>Rendim.</span></div>
+                                        <div class="lh-score"><strong>100</strong><span>Accesib.</span></div>
+                                        <div class="lh-score"><strong>100</strong><span>Prácticas</span></div>
+                                        <div class="lh-score"><strong>100</strong><span>SEO</span></div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <footer class="container-fluid text-center py-4">
-                <p>&copy; 2026 Juan Carlos Yasig - Portafolio profesional</p>
-            </footer>
-        </main>
-    </div>
+        <!-- ==================================================================
+             STACK TECNOLÓGICO ABIERTO (#stack)
+             ================================================================== -->
+        <section id="stack" class="band">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <span class="pill pill-yellow">Habilidades técnicas</span>
+                    <h2 class="section-title">Stack completo, del <span class="pastel-highlight yellow">backend</span> a la nube e IA.</h2>
+                    <p class="section-subtitle">
+                        Tecnologías y herramientas que utilizo en producción, consultoría y automatización,
+                        alineadas con mi CV tecnológico actualizado.
+                    </p>
+                </div>
+            </div>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
-    <script>
-        document.querySelectorAll('.filter-btn').forEach((button) => {
-            button.addEventListener('click', () => {
-                const filter = button.dataset.filter;
+            <div class="marquee-wrap" aria-hidden="true">
+                <div class="marquee-track">
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="">Laravel</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="">PHP</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="">JavaScript</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="">MySQL</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="">Python</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="">Java</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="">Spring Boot</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="">Docker</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" alt="" class="invert-light">Astro</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="">Tailwind CSS</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="">Linux</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">Git</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="" class="invert-light">Vercel</span>
+                    <!-- Duplicado para loop infinito -->
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="">Laravel</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="">PHP</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="">JavaScript</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="">MySQL</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="">Python</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="">Java</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="">Spring Boot</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="">Docker</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" alt="" class="invert-light">Astro</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="">Tailwind CSS</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="">Linux</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">Git</span>
+                    <span class="marquee-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="" class="invert-light">Vercel</span>
+                </div>
+            </div>
 
-                document.querySelectorAll('.filter-btn').forEach((item) => {
-                    item.classList.remove('active');
-                });
-                button.classList.add('active');
+            <div class="container">
+                <div class="stack-groups">
+                    <div class="stack-group" data-reveal="up" data-delay="1">
+                        <div class="stack-group-head">
+                            <h3>Lenguajes y Frameworks</h3>
+                            <p>Desarrollo web Full Stack, APIs, microservicios y sitios de alto rendimiento.</p>
+                        </div>
+                        <div class="logo-grid">
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">PHP</span>
+                                <span>PHP</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">LV</span>
+                                <span>Laravel</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/livewire/livewire-original.svg" alt="Livewire" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">LW</span>
+                                <span>Livewire</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">JS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">TW</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">BS</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">PY</span>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">JV</span>
+                                <span>Java</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">SB</span>
+                                <span>Spring Boot</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">DK</span>
+                                <span>Docker</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" alt="Astro" class="invert-light" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">AS</span>
+                                <span>Astro</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">JSF</span>
+                                <span>JSF / PrimeFaces</span>
+                            </div>
+                        </div>
+                    </div>
 
-                document.querySelectorAll('.cert-card').forEach((card) => {
-                    const shouldShow = filter === 'all' || card.dataset.category === filter;
-                    card.classList.toggle('is-hidden', !shouldShow);
-                });
-            });
-        });
+                    <div class="stack-group" data-reveal="up" data-delay="2">
+                        <div class="stack-group-head">
+                            <h3>Bases de Datos y SQL</h3>
+                            <p>Modelado relacional, arquitectura multi-tenant y optimización de consultas.</p>
+                        </div>
+                        <div class="logo-grid">
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">MY</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">PG</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">SQL</span>
+                                <span>SQL Associate</span>
+                            </div>
+                        </div>
+                    </div>
 
-        if (window.jQuery) {
-            $('[data-toggle="tooltip"]').tooltip();
-        }
-    </script>
+                    <div class="stack-group" data-reveal="up" data-delay="3">
+                        <div class="stack-group-head">
+                            <h3>IA y Automatización</h3>
+                            <p>Flujos acelerados con copilotos, prompts estructurados y agentes IA.</p>
+                        </div>
+                        <div class="logo-grid">
+                            <div class="tech-pill">
+                                <svg class="tech-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/>
+                                    <path d="M18.5 16l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/>
+                                </svg>
+                                <span>GPT Codex</span>
+                            </div>
+                            <div class="tech-pill">
+                                <svg class="tech-svg" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="GitHub Copilot">
+                                    <path d="M23.922 16.997C23.061 18.492 18.063 22.02 12 22.02 5.937 22.02.939 18.492.078 16.997A.641.641 0 0 1 0 16.741v-2.869a.883.883 0 0 1 .053-.22c.372-.935 1.347-2.292 2.605-2.656.167-.429.414-1.055.644-1.517a10.098 10.098 0 0 1-.052-1.086c0-1.331.282-2.499 1.132-3.368.397-.406.89-.717 1.474-.952C7.255 2.937 9.248 1.98 11.978 1.98c2.731 0 4.767.957 6.166 2.093.584.235 1.077.546 1.474.952.85.869 1.132 2.037 1.132 3.368 0 .368-.014.733-.052 1.086.23.462.477 1.088.644 1.517 1.258.364 2.233 1.721 2.605 2.656a.841.841 0 0 1 .053.22v2.869a.641.641 0 0 1-.078.256Zm-11.75-5.992h-.344a4.359 4.359 0 0 1-.355.508c-.77.947-1.918 1.492-3.508 1.492-1.725 0-2.989-.359-3.782-1.259a2.137 2.137 0 0 1-.085-.104L4 11.746v6.585c1.435.779 4.514 2.179 8 2.179 3.486 0 6.565-1.4 8-2.179v-6.585l-.098-.104s-.033.045-.085.104c-.793.9-2.057 1.259-3.782 1.259-1.59 0-2.738-.545-3.508-1.492a4.359 4.359 0 0 1-.355-.508Zm2.328 3.25c.549 0 1 .451 1 1v2c0 .549-.451 1-1 1-.549 0-1-.451-1-1v-2c0-.549.451-1 1-1Zm-5 0c.549 0 1 .451 1 1v2c0 .549-.451 1-1 1-.549 0-1-.451-1-1v-2c0-.549.451-1 1-1Zm3.313-6.185c.136 1.057.403 1.913.878 2.497.442.544 1.134.938 2.344.938 1.573 0 2.292-.337 2.657-.751.384-.435.558-1.15.558-2.361 0-1.14-.243-1.847-.705-2.319-.477-.488-1.319-.862-2.824-1.025-1.487-.161-2.192.138-2.533.529-.269.307-.437.808-.438 1.578v.021c0 .265.021.562.063.893Zm-1.626 0c.042-.331.063-.628.063-.894v-.02c-.001-.77-.169-1.271-.438-1.578-.341-.391-1.046-.69-2.533-.529-1.505.163-2.347.537-2.824 1.025-.462.472-.705 1.179-.705 2.319 0 1.211.175 1.926.558 2.361.365.414 1.084.751 2.657.751 1.21 0 1.902-.394 2.344-.938.475-.584.742-1.44.878-2.497Z"/>
+                                </svg>
+                                <span>GitHub Copilot</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">PE</span>
+                                <span>Prompt Engineering</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">AG</span>
+                                <span>Agentes IA</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">AI</span>
+                                <span>AI-Assisted Coding</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stack-group" data-reveal="up" data-delay="4">
+                        <div class="stack-group-head">
+                            <h3>Infraestructura, DevOps y APIs</h3>
+                            <p>Despliegue en VPS, servidores Linux, APIs REST y plataformas cloud.</p>
+                        </div>
+                        <div class="logo-grid">
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">LN</span>
+                                <span>Linux (Kali/Ubuntu)</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">VPS</span>
+                                <span>Contabo VPS</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">GT</span>
+                                <span>Git</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="invert-light" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">GH</span>
+                                <span>GitHub</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg" alt="Vite" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">VT</span>
+                                <span>Vite / pnpm</span>
+                            </div>
+                            <div class="tech-pill">
+                                <span class="tech-mono-badge">API</span>
+                                <span>REST (Brevo)</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" alt="Netlify" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">NL</span>
+                                <span>Netlify</span>
+                            </div>
+                            <div class="tech-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" class="invert-light" loading="lazy">
+                                <span class="tech-mono-badge tech-fallback">VC</span>
+                                <span>Vercel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             EXPERIENCIA PROFESIONAL ABIERTA (#experiencia) — banda pastel menta
+             ================================================================== -->
+        <section id="experiencia" class="band band-mint">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <span class="pill pill-green">Trayectoria</span>
+                    <h2 class="section-title">Experiencia <span class="pastel-highlight green">profesional</span></h2>
+                    <p class="section-subtitle">
+                        Sistemas municipales, SaaS contable multi-tenant, consultoría web a medida y aseguramiento de calidad (QA).
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <article class="exp-item" data-reveal="up" data-delay="1">
+                        <div class="exp-head">
+                            <div>
+                                <h3>Desarrollador Full Stack</h3>
+                                <div class="exp-company">Origami SmartGob</div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="pill pill-green">Reciente</span>
+                                <span class="pill pill-blue">Freelance · 2 meses</span>
+                            </div>
+                        </div>
+                        <ul class="exp-list">
+                            <li><strong>Rol integral:</strong> Análisis, diseño, desarrollo, integración y validación de funcionalidades para un sistema administrativo municipal (backend, frontend, base de datos, reportes y despliegues en ambientes de prueba).</li>
+                            <li><strong>Módulo de revisiones e infracciones vehiculares:</strong> Diseño de tablas, catálogos, relaciones e instrucciones SQL en <strong>PostgreSQL</strong> e interfaces <strong>JSF/PrimeFaces</strong> para registros, edición, validaciones, estados y acciones.</li>
+                            <li><strong>Documentación y auditoría:</strong> Gestión de documentos adjuntos y reportes PDF, más auditoría funcional y técnica del módulo antes de su publicación en la nube de pruebas.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">JSF / PrimeFaces</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Reportes PDF</span>
+                            <span class="tag">QA Técnico</span>
+                        </div>
+                    </article>
+
+                    <article class="exp-item" data-reveal="up" data-delay="2">
+                        <div class="exp-head">
+                            <div>
+                                <h3>Desarrollador Full Stack</h3>
+                                <div class="exp-company">Sistema Contable Multiempresa SaaS (Nube)</div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="pill pill-blue">Freelance · 10 meses</span>
+                            </div>
+                        </div>
+                        <ul class="exp-list">
+                            <li><strong>Arquitectura Multi-tenant:</strong> Diseño de base de datos relacional (MySQL) para separar y asegurar la información de múltiples empresas simultáneas, integrando facturación electrónica y conexión con el <strong>SRI</strong>.</li>
+                            <li><strong>Backend y APIs:</strong> Clases de servicio en Laravel para validación, generación y firma de documentos <strong>XML</strong> (facturas y notas de crédito).</li>
+                            <li><strong>Infraestructura y Despliegue:</strong> Administración de servidores Linux y producción en VPS (Contabo), compilación de assets (Vite/pnpm) y enlaces simbólicos.</li>
+                            <li><strong>Control de Versiones:</strong> Flujos colaborativos en GitHub e integración de ramas para actualizaciones estructurales seguras.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag">Laravel</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">XML / SRI</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">VPS Contabo</span>
+                            <span class="tag">Vite / pnpm</span>
+                            <span class="tag">GitHub</span>
+                        </div>
+                    </article>
+
+                    <article class="exp-item" data-reveal="up" data-delay="3">
+                        <div class="exp-head">
+                            <div>
+                                <h3>Consultor Tecnológico y Desarrollador Web</h3>
+                                <div class="exp-company">Desarrollo de Sistemas y Webs a Medida</div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="pill pill-blue">Freelance · 7 meses</span>
+                            </div>
+                        </div>
+                        <ul class="exp-list">
+                            <li><strong>Software Legal:</strong> Creación desde cero de un sistema de gestión para un bufete de abogados con Laravel, Blade y JS, automatizando flujos de trabajo y plazos legales.</li>
+                            <li><strong>Integración de Servicios:</strong> Notificaciones automatizadas vía API de Brevo y procesamiento seguro de carga/descarga de documentos (PDF, Excel, XML).</li>
+                            <li><strong>E-commerce y Soluciones Web:</strong> Aplicaciones web responsivas para restaurantes con catálogos dinámicos, validación de horarios y generación de códigos QR vía Python, desplegadas en Netlify.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag">Laravel / Blade</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API Brevo</span>
+                            <span class="tag">Python QR</span>
+                            <span class="tag">Netlify</span>
+                        </div>
+                    </article>
+
+                    <article class="exp-item" data-reveal="up" data-delay="4">
+                        <div class="exp-head">
+                            <div>
+                                <h3>Desarrollador y Analista de Pruebas</h3>
+                                <div class="exp-company">Idrix Technology S.A.</div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="pill pill-yellow">Presencial / Freelance · 1 año y 6 meses</span>
+                            </div>
+                        </div>
+                        <ul class="exp-list">
+                            <li><strong>Desarrollo Backend:</strong> Mantenimiento y creación de nuevos módulos personalizados para el sistema principal de la empresa, optimizando consultas y procedimientos en bases de datos SQL.</li>
+                            <li><strong>Aseguramiento de Calidad (QA):</strong> Ejecución de pruebas de software, depuración de funcionalidades implementadas y elaboración de documentación técnica para usuarios finales.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span class="tag">Backend</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">QA / Testing</span>
+                            <span class="tag">Documentación Técnica</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             PROYECTOS BENTO GRID (#proyectos)
+             ================================================================== -->
+        <section id="proyectos" class="band">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <span class="pill pill-blue">Portafolio seleccionado</span>
+                    <h2 class="section-title">Proyectos <span class="pastel-highlight blue">destacados</span></h2>
+                    <p class="section-subtitle">
+                        Haz clic en cualquier proyecto para explorar su detalle técnico, capturas reales y enlaces activos.
+                    </p>
+                </div>
+
+                <div class="filter-bar" role="group" aria-label="Filtrar proyectos">
+                    <button type="button" class="filter-btn active" data-project-filter="all">Todos</button>
+                    <button type="button" class="filter-btn" data-project-filter="saas">SaaS / Sistemas</button>
+                    <button type="button" class="filter-btn" data-project-filter="web">Webs y Cervel</button>
+                    <button type="button" class="filter-btn" data-project-filter="ia">IA y Seguridad</button>
+                </div>
+
+                <div id="projectsGrid" class="projects-bento">
+                    <article class="project-card span-8" data-category="web" data-project="diosa" tabindex="0" role="button" data-reveal="up" data-delay="1">
+                        <div class="project-media">
+                            <img src="imagenes/cervel/diosa-desktop.png" alt="Captura del catálogo web Diosa de la Fortuna" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Caso real · Cervel</span>
+                                <h3>Diosa de la Fortuna</h3>
+                                <p>Catálogo web rápido pensado para compra y consulta desde celular. Lighthouse: 99 rendimiento, 100 accesibilidad, buenas prácticas y SEO.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">Cervel</span>
+                                    <span class="tag">SEO 100</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="saas" data-project="origami" tabindex="0" role="button" data-reveal="up" data-delay="2">
+                        <div class="project-media">
+                            <div class="project-blueprint">
+                                <div class="bp-header">
+                                    <span>ORIGAMI · SMARTGOB</span>
+                                    <span class="bp-badge">Municipal</span>
+                                </div>
+                                <div class="bp-rows">
+                                    <div class="bp-row"><span>Revisiones vehiculares</span><em>PostgreSQL</em></div>
+                                    <div class="bp-row"><span>Infracciones y estados</span><em>JSF/PrimeFaces</em></div>
+                                    <div class="bp-row"><span>Reportes y adjuntos</span><em>PDF</em></div>
+                                    <div class="bp-row"><span>Auditoría previa</span><em>Validado</em></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Sistema municipal</span>
+                                <h3>Origami SmartGob</h3>
+                                <p>Módulo completo de revisiones e infracciones vehiculares con PostgreSQL, JSF/PrimeFaces y reportes PDF.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">PostgreSQL</span>
+                                    <span class="tag">JSF</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card span-6" data-category="saas" data-project="contable" tabindex="0" role="button" data-reveal="up" data-delay="1">
+                        <div class="project-media">
+                            <img src="imagenes/sistemacontable.png" alt="Captura del Sistema Contable Multiempresa SaaS" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">SaaS Multi-tenant</span>
+                                <h3>Sistema Contable Multiempresa</h3>
+                                <p>Plataforma en la nube con facturación electrónica, firma de XML para el SRI y despliegue en VPS Linux Contabo.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">Laravel</span>
+                                    <span class="tag">MySQL</span>
+                                    <span class="tag">SRI</span>
+                                    <span class="tag">VPS</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card span-6" data-category="ia" data-project="fortify" tabindex="0" role="button" data-reveal="up" data-delay="2">
+                        <div class="project-media">
+                            <img src="imagenes/iteracion5.png" alt="Captura de Fortify AI" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Ciberseguridad + IA</span>
+                                <h3>Fortify AI</h3>
+                                <p>Escaneo de puertos y vulnerabilidades con Nmap en redes locales, con recomendaciones de mitigación generadas por IA.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">PHP</span>
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Nmap</span>
+                                    <span class="tag">IA</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web ia" data-project="cervel-lab" tabindex="0" role="button" data-reveal="up" data-delay="1">
+                        <div class="project-media">
+                            <img src="imagenes/cervel/cervel-lab.webp" alt="Vista de Cervel Lab" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Producto · Cervel</span>
+                                <h3>Cervel Lab</h3>
+                                <p>Prototipador visual interactivo para configurar estilo, secciones y exportar una propuesta PDF en vivo.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">Astro</span>
+                                    <span class="tag">PDF</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="saas" data-project="legal" tabindex="0" role="button" data-reveal="up" data-delay="2">
+                        <div class="project-media">
+                            <div class="project-blueprint legal">
+                                <div class="bp-header">
+                                    <span>GESTIÓN LEGAL</span>
+                                    <span class="bp-badge">A medida</span>
+                                </div>
+                                <div class="bp-rows">
+                                    <div class="bp-row"><span>Flujos y plazos</span><em>Automatizado</em></div>
+                                    <div class="bp-row"><span>Notificaciones</span><em>API Brevo</em></div>
+                                    <div class="bp-row"><span>Documentos seguros</span><em>PDF/XLS/XML</em></div>
+                                    <div class="bp-row"><span>Stack base</span><em>Laravel/Blade</em></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Software a medida</span>
+                                <h3>Sistema de Gestión Legal</h3>
+                                <p>Plataforma desde cero para bufete de abogados con plazos automáticos, alertas vía Brevo y gestión documental.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">Laravel</span>
+                                    <span class="tag">Brevo API</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web" data-project="providencia" tabindex="0" role="button" data-reveal="up" data-delay="3">
+                        <div class="project-media">
+                            <img src="imagenes/laprovidencia.png" alt="Captura de Encebollados La Providencia" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Restaurante</span>
+                                <h3>Encebollados La Providencia</h3>
+                                <p>Web gastronómica con menú dinámico, validación de horarios, reservas y códigos QR generados con Python.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">JS</span>
+                                    <span class="tag">Python QR</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card span-6" data-category="web" data-project="pcrepair" tabindex="0" role="button" data-reveal="up" data-delay="1">
+                        <div class="project-media">
+                            <img src="imagenes/pcrepair.png" alt="Captura de PC Repair SD" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Servicios técnicos</span>
+                                <h3>PC Repair SD</h3>
+                                <p>Sitio web comercial de soporte técnico y seguridad CCTV con catálogo filtrable y carrito de consulta.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">HTML / CSS</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">Netlify</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card span-6" data-category="web" data-project="greenesse" tabindex="0" role="button" data-reveal="up" data-delay="2">
+                        <div class="project-media">
+                            <img src="imagenes/greenesse1.png" alt="Captura de Greenesse" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div>
+                                <span class="project-type">Web informativa</span>
+                                <h3>Greenesse</h3>
+                                <p>Plataforma responsiva de salud integral y bienestar con navegación temática y despliegue en Vercel.</p>
+                            </div>
+                            <div class="project-footer">
+                                <div class="project-tags">
+                                    <span class="tag">Bootstrap</span>
+                                    <span class="tag">Responsive</span>
+                                    <span class="tag">Vercel</span>
+                                </div>
+                                <span class="project-cta">Ver detalle</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             EDUCACIÓN ABIERTA Y CERTIFICACIONES (#certificaciones) — banda lavanda
+             ================================================================== -->
+        <section id="certificaciones" class="band band-lavender">
+            <div class="container">
+                <div class="section-header" data-reveal="up">
+                    <span class="pill pill-lavender">Formación verificada</span>
+                    <h2 class="section-title">Educación y <span class="pastel-highlight lavender">certificaciones</span></h2>
+                    <p class="section-subtitle">
+                        Titulación universitaria, reconocimiento científico y 19 credenciales PDF filtrables por especialidad.
+                    </p>
+                </div>
+
+                <!-- Educación y logros directamente sobre el lienzo (sin cards) -->
+                <div class="edu-grid">
+                    <article class="edu-item wide" data-reveal="up" data-delay="1">
+                        <span class="pill pill-blue" style="width:fit-content;">Educación Superior</span>
+                        <h3>Ingeniería en Tecnologías de la Información</h3>
+                        <p>Universidad de las Fuerzas Armadas (ESPE) · Ecuador</p>
+                        <div class="edu-meta">
+                            <span>Graduación: Junio 2026</span>
+                        </div>
+                    </article>
+
+                    <article class="edu-item wide" data-reveal="up" data-delay="2">
+                        <span class="pill pill-yellow" style="width:fit-content;">Reconocimiento</span>
+                        <h3>1er Lugar — Concurso de Pósters Científicos de Proyectos Sociales</h3>
+                        <p>Universidad de las Fuerzas Armadas (ESPE) · Ecuador</p>
+                        <div class="edu-meta">
+                            <span>Agosto 2024</span>
+                        </div>
+                    </article>
+
+                    <article class="edu-item" data-reveal="up" data-delay="1">
+                        <span class="pill pill-green" style="width:fit-content;">Especialización</span>
+                        <h3>Bases de Datos (SQL Associate)</h3>
+                        <p>DataCamp · SQA0010785368447</p>
+                        <div class="edu-meta">
+                            <span>Agosto 2026</span>
+                            <a href="certificados/SQLAssociate.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="edu-item" data-reveal="up" data-delay="2">
+                        <span class="pill pill-lavender" style="width:fit-content;">Especialización</span>
+                        <h3>IA y Desarrollo Asistido</h3>
+                        <p>DataCamp · Copilot, Prompt Engineering, AI Agents</p>
+                        <div class="edu-meta">
+                            <span>Agosto 2026</span>
+                            <a href="certificados/fundamentosGithubCopilot.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="edu-item" data-reveal="up" data-delay="3">
+                        <span class="pill pill-coral" style="width:fit-content;">Formación Backend</span>
+                        <h3>Desarrollador de Software y Backend</h3>
+                        <p>IDrix Technology S.A. / Fundación Carlos Slim</p>
+                        <div class="edu-meta">
+                            <span>Octubre 2024 · 406 horas</span>
+                            <a href="certificados/desarrolladorBackend.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="filter-bar" role="group" aria-label="Filtrar certificados">
+                    <button type="button" class="filter-btn active" data-cert-filter="all">Todos</button>
+                    <button type="button" class="filter-btn" data-cert-filter="ia">IA y Copilot</button>
+                    <button type="button" class="filter-btn" data-cert-filter="sql">SQL</button>
+                    <button type="button" class="filter-btn" data-cert-filter="backend">Backend</button>
+                    <button type="button" class="filter-btn" data-cert-filter="devops">DevOps</button>
+                    <button type="button" class="filter-btn" data-cert-filter="digital">Digital</button>
+                    <span id="certCount" class="cert-count-badge">Mostrando 19 de 19 certificados</span>
+                </div>
+
+                <div id="certGrid" class="cert-grid">
+                    <article class="cert-card" data-category="sql" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">SQL</span>
+                            <h3>SQL Associate</h3>
+                            <p>DataCamp · 30 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>SQA0010785368447</span>
+                            <a href="certificados/SQLAssociate.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="sql" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">SQL</span>
+                            <h3>Intermediate SQL</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>4 horas</span>
+                            <a href="certificados/SQLIntermedio.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="sql" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">SQL</span>
+                            <h3>Introduction to SQL</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>2 horas</span>
+                            <a href="certificados/introduccionSQL.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>GitHub Copilot Fundamentals (GH-300)</h3>
+                            <p>DataCamp · 30 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>5 horas</span>
+                            <a href="certificados/fundamentosGithubCopilot.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>Advanced AI-Assisted Coding</h3>
+                            <p>DataCamp · 30 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 h 30 min</span>
+                            <a href="certificados/avanzadoAsistenciaIaParaDesarrolladores.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>AI-Assisted Coding for Developers</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 h 30 min</span>
+                            <a href="certificados/asistenciaIACodigoParaDesarrolladores.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>Software Development with GitHub Copilot</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 h 30 min</span>
+                            <a href="certificados/desarrolloSoftwareConGithubCopilot.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>Understanding Prompt Engineering</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 hora</span>
+                            <a href="certificados/ingenieriaEnPrompts.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>Introduction to AI Agents</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 h 30 min</span>
+                            <a href="certificados/introduccionAgentesConIA.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>Intermediate ChatGPT</h3>
+                            <p>DataCamp · 30 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 hora</span>
+                            <a href="certificados/intermedioGPT.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>AI Ethics</h3>
+                            <p>DataCamp · 30 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>1 hora</span>
+                            <a href="certificados/eticaDeLaIA.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="ia" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">IA y Copilot</span>
+                            <h3>Generative AI Literacy</h3>
+                            <p>SkillQuest · 12 septiembre 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>No. 89153860</span>
+                            <a href="certificados/GenerativeAILiteracy.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="backend" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">Backend</span>
+                            <h3>Desarrollador Back-end</h3>
+                            <p>Fundación Carlos Slim · 27 octubre 2024</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>106 horas</span>
+                            <a href="certificados/desarrolladorBackend.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="backend" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">Backend</span>
+                            <h3>Control de versiones</h3>
+                            <p>Fundación Carlos Slim · 3 noviembre 2024</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>21 horas</span>
+                            <a href="certificados/controlDeVersiones.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="backend" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">Backend</span>
+                            <h3>Gestiona tu portafolio como desarrollador</h3>
+                            <p>Fundación Carlos Slim · 2 noviembre 2024</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>22 horas</span>
+                            <a href="certificados/gestionaPortafolioComoDesarrollador.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="backend" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">Backend</span>
+                            <h3>Introduction to Python</h3>
+                            <p>DataCamp · 29 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>4 horas</span>
+                            <a href="certificados/introduccionPython.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="devops" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">DevOps</span>
+                            <h3>Introducción a DevOps</h3>
+                            <p>Microsoft Learn · 10 septiembre 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>Microsoft</span>
+                            <a href="certificados/IntroduccionDevOpsMicrosoft.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="digital" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">Digital</span>
+                            <h3>Comercio digital</h3>
+                            <p>Fundación Carlos Slim · 12 agosto 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>52 horas</span>
+                            <a href="certificados/comercioDigital.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                    <article class="cert-card" data-category="digital" data-reveal="up">
+                        <div>
+                            <span class="cert-cat">Digital</span>
+                            <h3>Tu negocio en Internet</h3>
+                            <p>Fundación Carlos Slim · 29 julio 2026</p>
+                        </div>
+                        <div class="cert-foot">
+                            <span>12 horas</span>
+                            <a href="certificados/tuNegocioEnInternet.pdf" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             CONTACTO ABIERTO + CERVEL (#contacto) — banda crema suave
+             ================================================================== -->
+        <section id="contacto" class="band band-cream">
+            <div class="container">
+                <div class="contact-layout">
+                    <div class="contact-open" data-reveal="up" data-delay="1">
+                        <span class="pill pill-yellow">Contacto directo</span>
+                        <h2>¿Buscas un desarrollador Full Stack listo para entregar resultados?</h2>
+                        <p>
+                            Disponible para roles técnicos, proyectos freelance, desarrollo SaaS, automatización,
+                            bases de datos SQL, QA y despliegue en producción.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="mailto:juanchoyasig@gmail.com" class="btn btn-primary">Escribir correo</a>
+                            <a href="https://wa.me/593967212283?text=Hola%20Juan%2C%20te%20contacto%20desde%20tu%20portafolio" target="_blank" rel="noopener noreferrer" class="btn btn-tonal">WhatsApp</a>
+                            <a href="cv_juan_yasig_tecnologias.pdf" target="_blank" rel="noopener noreferrer" class="btn">Ver CV actual (PDF)</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-cervel-card" data-reveal="up" data-delay="2">
+                        <span class="cervel-kicker">Servicio web · Cervel</span>
+                        <h3>¿Necesitas una web rápida para tu negocio?</h3>
+                        <p>
+                            Conoce planes, casos reales y arma tu propuesta visual en minutos desde Cervel Lab.
+                        </p>
+                        <a href="https://www.cervel.link" target="_blank" rel="noopener noreferrer" class="btn btn-cervel" style="width:100%;">
+                            Visitar www.cervel.link
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 Juan Carlos Yasig Montenegro · Santo Domingo de los Tsáchilas, Ecuador</span>
+            <div class="footer-links">
+                <a href="https://www.cervel.link" target="_blank" rel="noopener noreferrer">cervel.link</a>
+                <a href="https://github.com/juanelocy" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/juancarlosyasig" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv_juan_yasig_tecnologias.pdf" target="_blank" rel="noopener noreferrer">CV PDF</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal nativo accesible para proyectos -->
+    <dialog id="projectModal" class="project-modal" aria-labelledby="modalTitle">
+        <div class="modal-inner">
+            <div class="modal-head">
+                <div>
+                    <span id="modalType" class="project-type"></span>
+                    <h3 id="modalTitle"></h3>
+                </div>
+                <button id="modalClose" type="button" class="modal-close" aria-label="Cerrar ventana">&times;</button>
+            </div>
+            <div class="modal-scroll">
+                <div id="modalGallery" class="modal-gallery"></div>
+                <p id="modalSummary" class="modal-summary"></p>
+                <div id="modalTags" class="project-tags"></div>
+                <div id="modalLinks" class="modal-links"></div>
+            </div>
+        </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
 </body>
 
 </html>
